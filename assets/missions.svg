@@ -18,8 +18,8 @@
 <text x="268" y="120" font-size="10.5" text-anchor="start" font-weight="normal" fill="#fff" opacity="0.8">Missão secreta (sem descrição ainda)</text>
 <text x="520" y="126" font-size="11" text-anchor="start" font-weight="bold" fill="#fff">—</text>
 <text x="612" y="126" font-size="11" text-anchor="start" font-weight="normal" fill="#fff">* 0</text>
-<rect x="668" y="111" width="104" height="22" fill="#fff"/>
-<text x="720" y="126" font-size="11" text-anchor="middle" font-weight="bold" fill="#000">EM COMBATE</text>
+<rect x="668" y="111" width="104" height="22" fill="none" stroke="#fff"/>
+<text x="720" y="126" font-size="11" text-anchor="middle" font-weight="bold" fill="#fff">EM ORBITA</text>
 <line x1="28" y1="147" x2="772" y2="147" stroke="#fff" stroke-opacity="0.18" stroke-dasharray="3 4"/>
 <text x="28" y="168" font-size="9" text-anchor="start" font-weight="normal" fill="#fff" opacity="0.55">MISSAO 02</text>
 <g filter="url(#glow)"><text x="28" y="188" font-size="15" text-anchor="start" font-weight="bold" fill="#fff">Santo-Taquito</text></g>
